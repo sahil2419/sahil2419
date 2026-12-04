@@ -1,79 +1,88 @@
-👋 Hey, I'm Sahil More!
+👋 Hi, I'm Sahil More!
 
-💻 Computer Science Engineering Student | Cybersecurity Enthusiast | Developer
+Cybersecurity Enthusiast | Computer Science Engineering Student | Developer
 
-I'm a Computer Science Engineering student specializing in IoT, Cybersecurity & Blockchain Technology, passionate about cybersecurity, ethical hacking, and software development.
+I'm a Computer Science Engineering student specializing in IoT, Cybersecurity and Blockchain Technology.
 
-I enjoy exploring technologies, understanding how systems work, solving problems, and building practical projects.
+I'm passionate about cybersecurity, ethical hacking, software development and exploring new technologies. I enjoy learning by building projects, experimenting with security tools and solving real-world problems.
 
-Currently, I'm focused on developing my skills in Cybersecurity, Cloud Security, Network Security, and Python, while gaining hands-on experience through practical labs and projects.
+Currently, I'm focused on developing my skills in Cybersecurity, Network Security, Cloud Security and Python.
 
 ---
 
 🚀 About Me
 
 - 🎓 Computer Science Engineering Student.
-- 🔐 Interested in Cybersecurity & Ethical Hacking.
+- 🔐 Interested in Cybersecurity and Ethical Hacking.
 - ☁️ Exploring Cloud Security and AWS.
-- 🛡️ Learning Network Security, VAPT & Vulnerability Assessment.
+- 🛡️ Learning Network Security and VAPT.
 - 💻 Interested in Python and Web Development.
-- 🧪 Practicing cybersecurity on TryHackMe.
+- 🧪 Practicing hands-on cybersecurity labs on TryHackMe.
 - 🔍 Exploring security tools and techniques.
 - 🎯 Aspiring SOC Analyst / Cloud Security Professional.
-- 🌱 Always learning and building new things.
+- 🌱 Always learning and improving.
 
 ---
 
-🛠️ Tech Stack & Tools
+🛠️ Technical Skills
 
-Programming & Web Development
+Programming Languages
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- Python
+- JavaScript
 
-Cybersecurity & Networking
+Web Technologies
 
-"Kali Linux" (https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-"Nmap" (https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-"Burp Suite" (https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-"Nessus" (https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)
+- HTML5
+- CSS3
 
-Tools & Platforms
+Cybersecurity Tools
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- Kali Linux
+- Nmap
+- Burp Suite
+- Nessus
+
+Other Tools
+
+- Git
+- GitHub
+- VS Code
+- Linux
+
 ---
 
 📌 Featured Projects
 
-🔐 Cybersecurity Toolkit
+1. Cybersecurity Toolkit 🔐
 
-A web-based cybersecurity project focused on basic phishing detection and website security checking.
+A web-based project focused on basic phishing detection and website security checking.
 
-- Basic phishing URL detection using predefined rules.
-- Website security checking functionality.
+Features:
+
+- Basic phishing URL detection.
+- Website security checking.
 - Interactive user interface.
-- Displays results based on basic security indicators.
+- Security risk indication based on predefined rules.
 
-Tech Stack: HTML | CSS | JavaScript
+Technologies: HTML, CSS, JavaScript
 
 ---
 
-🛡️ Cybersecurity Practical Labs
+2. Cybersecurity Practical Labs 🛡️
 
-Hands-on learning and exploration of cybersecurity concepts and tools.
+Hands-on exploration of cybersecurity concepts and security tools.
+
+Learning areas:
 
 - Network scanning and reconnaissance.
-- Information gathering and enumeration.
-- Linux commands and system exploration.
-- Web application security testing.
-- Vulnerability assessment fundamentals.
+- Information gathering.
+- Enumeration.
+- Linux commands.
+- Web application security.
+- Vulnerability assessment.
 
-Tools: Kali Linux | Nmap | Burp Suite | TryHackMe
+Tools: Kali Linux, Nmap, Burp Suite, TryHackMe
 
 ---
 
@@ -82,36 +91,40 @@ Tools: Kali Linux | Nmap | Burp Suite | TryHackMe
 - Ethical Hacking
 - Penetration Testing (VAPT)
 - Network Security
-- Cloud Security & AWS
+- Cloud Security
+- AWS Fundamentals
 - Python Programming
 - Web Application Security
-- SOC Operations & Security Monitoring
+- SOC Operations
 
 ---
 
-📊 GitHub Statistics
+🎯 My Career Interests
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
-</p>---
+- Cybersecurity Analyst
+- SOC Analyst
+- Cloud Security
+- Ethical Hacking
+- Vulnerability Assessment and Penetration Testing
+
+---
 
 🌐 Connect With Me
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_URL)
-
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (YOUR_GITHUB_URL)
-
-""Email" (https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:YOUR_EMAIL)
-
+- GitHub: (https://github.com/sahil2419)
+- LinkedIn: www.linkedin.com/in/sahil-more24
+- Email:sahilmmore2406@gmail.com
 ---
 
 💭 My Philosophy
 
 Learn. Build. Break. Secure. Improve. Repeat.
 
+I believe the best way to learn technology is through hands-on experience, experimentation and continuous improvement.
+
+Every challenge is an opportunity to learn something new.
+
+⭐ Thanks for visiting my profile!
 I believe the best way to understand technology is through hands-on experience, experimentation, and solving real-world problems.
 
 Every challenge is an opportunity to learn something new.
